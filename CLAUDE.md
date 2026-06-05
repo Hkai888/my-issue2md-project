@@ -231,3 +231,6 @@ DAO / Repository 只负责数据访问。
 优先使用最小 Diff 完成需求。
 
 代码必须符合现有项目风格，而不是追求理论上的最佳实践。
+
+## 8. Spec原则
+@./specs/README.md
